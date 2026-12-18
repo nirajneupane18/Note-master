@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_void">#FF070A1A</color>
+    <color name="indigo_night">#FF0B0F29</color>
+    <color name="royal_gold">#FFF5C451</color>
+    <color name="neural_cyan">#FF38E8FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Note Master",
+  "description": "Offline-first AI Student Notes, Batch OCR Scanner, Summarizer, Flashcards, MCQ Quizzes & Personal Study Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
